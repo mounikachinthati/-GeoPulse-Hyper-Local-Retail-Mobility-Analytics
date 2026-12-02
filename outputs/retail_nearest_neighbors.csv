@@ -1,0 +1,63 @@
+place_name,latitude,longitude,nearest_retail_location,nearest_latitude,nearest_longitude,nearest_distance_m
+Duroflex,16.2893144,80.4604643,Mahindra Pioneer Autoworld,16.289314,80.460464,0.05
+Mahindra Pioneer Autoworld,16.289314,80.460464,Duroflex,16.2893144,80.4604643,0.05
+Vijay Krishna Graphics,16.29204767,80.44833044,Venkateshwara and Company Offset Printers,16.29204876,80.44833944,0.97
+Venkateshwara and Company Offset Printers,16.29204876,80.44833944,Vijay Krishna Graphics,16.29204767,80.44833044,0.97
+Durga Glasses,16.29013032,80.4467368,New Telugunadu Family Articles,16.29012358,80.44675166,1.75
+New Telugunadu Family Articles,16.29012358,80.44675166,Durga Glasses,16.29013032,80.4467368,1.75
+Sree G V R C Medical Stores,16.2934789,80.4472777,Bharath Shoe Mart,16.29355106,80.4472052,11.15
+Bharath Shoe Mart,16.29355106,80.4472052,Sree G V R C Medical Stores,16.2934789,80.4472777,11.15
+Chandanaz - The Authentic Jeweller - Gold and Silver,16.29336776,80.44834908,Chandana Brothers,16.29329966,80.44843382,11.8
+Chandana Brothers,16.29329966,80.44843382,Chandanaz - The Authentic Jeweller - Gold and Silver,16.29336776,80.44834908,11.8
+Sai Pawan CD Version,16.29085199,80.45928193,Mani Gift Articles,16.29097463,80.45926913,13.71
+Mani Gift Articles,16.29097463,80.45926913,Sai Pawan CD Version,16.29085199,80.45928193,13.71
+Aditya Jewellery,16.28939128,80.44746291,Sri Lakshmi Jewellers,16.28929831,80.44736625,14.6
+Sri Lakshmi Jewellers,16.28929831,80.44736625,Aditya Jewellery,16.28939128,80.44746291,14.6
+JC Hosiery and Kids Stores,16.29304774,80.44957657,Titanic Showroom,16.29295962,80.44947354,14.73
+Titanic Showroom,16.29295962,80.44947354,JC Hosiery and Kids Stores,16.29304774,80.44957657,14.73
+Akshay Jewelers,16.28951561,80.44686486,Marwadi Ghee Sweets,16.28943239,80.44675196,15.19
+Marwadi Ghee Sweets,16.28943239,80.44675196,Akshay Jewelers,16.28951561,80.44686486,15.19
+Morris Garages India,16.28929,80.44722,Sri Lakshmi Jewellers,16.28929831,80.44736625,15.64
+Mallikharjuna Pooja and Pachari Store,16.29015098,80.44692861,New Telugunadu Family Articles,16.29012358,80.44675166,19.13
+Quality Snacks and Tea,16.29244033,80.45271548,Rowdy Men's Wear,16.29239243,80.45253718,19.76
+Rowdy Men's Wear,16.29239243,80.45253718,Quality Snacks and Tea,16.29244033,80.45271548,19.76
+Hotel Swarnandhra,16.292771,80.452254,Coastal Hybrid Seeds Depo,16.29276758,80.45244864,20.78
+Coastal Hybrid Seeds Depo,16.29276758,80.45244864,Hotel Swarnandhra,16.292771,80.452254,20.78
+Dawat Biryani House,16.29284441,80.45207155,Hotel Swarnandhra,16.292771,80.452254,21.11
+Sri Vijaya Madhavi Jewellers,16.28933132,80.44695873,Akshay Jewelers,16.28951561,80.44686486,22.81
+Santhoshi Tailoring Materials,16.29184609,80.44828029,Vijay Krishna Graphics,16.29204767,80.44833044,23.04
+Hanuma Sai Electronics,16.29395134,80.44783474,Srinivasa Electronics,16.29366326,80.44783986,32.04
+Srinivasa Electronics,16.29366326,80.44783986,Hanuma Sai Electronics,16.29395134,80.44783474,32.04
+Biryani Palace,16.29301563,80.45144265,Ice n spice Guntur,16.292738807867178,80.45133100472727,33.01
+Ice n spice Guntur,16.292738807867178,80.45133100472727,Biryani Palace,16.29301563,80.45144265,33.01
+Charminar Hotel,16.29102711,80.45314469,Arfa Mobiles,16.29093102,80.4528498,33.24
+Arfa Mobiles,16.29093102,80.4528498,Charminar Hotel,16.29102711,80.45314469,33.24
+Babu Jewellers,16.28898094,80.4471834,Morris Garages India,16.28929,80.44722,34.59
+Sai Balaji Fancy and Decorations,16.29047524,80.44700441,Mallikharjuna Pooja and Pachari Store,16.29015098,80.44692861,36.95
+Amrit Jewellers,16.28909527,80.44667585,Marwadi Ghee Sweets,16.28943239,80.44675196,38.36
+ayush_automobiles_guntur_,16.29339,80.44967,JC Hosiery and Kids Stores,16.29304774,80.44957657,39.34
+Sri Vengamamba Ghee Sweets and Cool Drinks,16.2922863,80.45305511,Quality Snacks and Tea,16.29244033,80.45271548,40.09
+Sri Vinayaka Electrical,16.29078959,80.4468044,Sai Balaji Fancy and Decorations,16.29047524,80.44700441,40.96
+"New Holland Agriculture, Sree Ram Tractors",16.28958,80.46018,Duroflex,16.2893144,80.4604643,42.34
+Lakshmi Ganapathi Dresses,16.29116404,80.44700068,Sri Vinayaka Electrical,16.29078959,80.4468044,46.61
+Chowdary Cycle Shop,16.29249109,80.447141,Himani Ghee Sweets,16.29224334,80.44675718,49.37
+Himani Ghee Sweets,16.29224334,80.44675718,Chowdary Cycle Shop,16.29249109,80.447141,49.37
+Sri Raghavendra Hot Chips,16.29329433,80.44890884,Chandana Brothers,16.29329966,80.44843382,50.7
+Sonovision Gnt1,16.2941956,80.44743175,Hanuma Sai Electronics,16.29395134,80.44783474,50.87
+Rajalakshmi Fancy and Kangan Hall,16.29117036,80.459718,Mani Gift Articles,16.29097463,80.45926913,52.62
+Navatha Audio,16.29401765,80.44832432,Hanuma Sai Electronics,16.29395134,80.44783474,52.77
+Star Bike Point,16.29327698,80.45015896,ayush_automobiles_guntur_,16.29339,80.44967,53.68
+Royal enterprises,16.29295902,80.44738433,Chowdary Cycle Shop,16.29249109,80.447141,58.15
+New Liberty Footwear,16.29171378,80.44675576,Himani Ghee Sweets,16.29224334,80.44675718,58.88
+Sri Kanaka Durga Tea Stall,16.29198001,80.45351814,Sri Vengamamba Ghee Sweets and Cool Drinks,16.2922863,80.45305511,60.02
+Devi Setty Mallaiah and Sons,16.291952,80.44772,Santhoshi Tailoring Materials,16.29184609,80.44828029,60.95
+National SportsWear,16.29285261,80.45329232,Sri Vengamamba Ghee Sweets and Cool Drinks,16.2922863,80.45305511,67.87
+Lakshmi Srinivasa General Store,16.28952435083438,80.45948237600216,"New Holland Agriculture, Sree Ram Tractors",16.28958,80.46018,74.71
+Sarvani Sankar Bullion Jewellers and Works,16.28984474,80.44800307,Aditya Jewellery,16.28939128,80.44746291,76.59
+Pietza Pizza Guntur,16.290483187913,80.452194213867,Arfa Mobiles,16.29093102,80.4528498,85.88
+"New Hotel Madras Bilal, GUNTUR",16.29350454,80.45274633,Coastal Hybrid Seeds Depo,16.29276758,80.45244864,87.89
+KK TRENDS,16.29208353,80.44945233,Titanic Showroom,16.29295962,80.44947354,97.44
+Hindustan Video and Studios,16.28912262,80.44888689,Sarvani Sankar Bullion Jewellers and Works,16.28984474,80.44800307,123.88
+Best Price Modern Wholesale India,16.29105988031,80.454339981079,Charminar Hotel,16.29102711,80.45314469,127.63
+Ayyappa Binding Works,16.29063545,80.44971615,KK TRENDS,16.29208353,80.44945233,163.46
+Success Hari Boutiques and Aerobics,16.29148875,80.45696132,Mani Gift Articles,16.29097463,80.45926913,252.86
