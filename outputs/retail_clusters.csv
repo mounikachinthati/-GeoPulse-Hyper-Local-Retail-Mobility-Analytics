@@ -1,0 +1,63 @@
+place_name,category,taxonomy_primary,address,city,postcode,longitude,latitude,phone,email,confidence,is_retail,cluster_id
+Amrit Jewellers,fashion_and_apparel_store,jewelry_store,Etukuru Rd,Guntur,522003,80.44667585,16.28909527,+918632220150,amritjeweller150@gmail.com,0.77479088306427,True,0
+Sri Vijaya Madhavi Jewellers,fashion_and_apparel_store,jewelry_store,Cloth Bazar,Guntur,522003,80.44695873,16.28933132,+919391515559,,0.48468896746635437,True,0
+Marwadi Ghee Sweets,casual_eatery,candy_store,Etukuru Rd,Guntur,522003,80.44675196,16.28943239,+918500360333,,0.6163539290428162,True,0
+Akshay Jewelers,fashion_and_apparel_store,jewelry_store,Etukuru Rd,Guntur,522003,80.44686486,16.28951561,,,0.5135437250137329,True,0
+Himani Ghee Sweets,casual_eatery,candy_store,"Municipal Complex, Jinnah Tower Center Rd",Guntur,522003,80.44675718,16.29224334,+918632221770,puzvika.kanna321@gmail.com,0.4779490530490875,True,0
+New Liberty Footwear,fashion_and_apparel_store,shoe_store,,Guntur,522003,80.44675576,16.29171378,+919849201080,,0.212943896651268,True,0
+Lakshmi Ganapathi Dresses,fashion_and_apparel_store,womens_clothing_store,"Police Station, Main Rd, opp. Lalapet",Guntur,522003,80.44700068,16.29116404,+918636640331,,0.30733993649482727,True,0
+Sri Vinayaka Electrical,shopping,shopping,Etukuru Road,Guntur,522003,80.4468044,16.29078959,,,0.314085990190506,True,0
+Sai Balaji Fancy and Decorations,shopping,shopping,Etukuru Rd,Guntur,522003,80.44700441,16.29047524,+918978323411,,0.2790903151035309,True,0
+Mallikharjuna Pooja and Pachari Store,food_and_beverage_store,grocery_store,"Patnam Bazar Rd, beside Gandhi Statue",Guntur,522003,80.44692861,16.29015098,+918125776524,,0.3972935080528259,True,0
+Durga Glasses,fashion_and_apparel_store,eyewear_store,"DURGA GLASSES, lalapet mainroad fruitmarket, 23-1-139, opp. to sharma sweets",Guntur,522003,80.4467368,16.29013032,+917981373959,,0.23925986886024475,True,0
+New Telugunadu Family Articles,shopping,shopping,Main Rd,Guntur,522003,80.44675166,16.29012358,+919490343252,,0.31034597754478455,True,0
+Pietza Pizza Guntur,restaurant,pizza_restaurant,"S.V.N Colony, Navabharath Nagar",Guntur,522006,80.452194213867,16.290483187913,,pietzapizza.gnt@gmail.com,0.6404552459716797,True,2
+Sai Pawan CD Version,shopping,shopping,Old Guntur Main Road,Guntur,522001,80.45928193,16.29085199,,,0.27195435762405396,True,1
+Rajalakshmi Fancy and Kangan Hall,shopping,shopping,"Main Road, Old Guntur",Guntur,522001,80.459718,16.29117036,,,0.30326515436172485,True,1
+Mani Gift Articles,flowers_and_gifts_store,flowers_and_gifts_store,"main road, near ANJANEYA SWAMI TEMPLE",Guntur,522001,80.45926913,16.29097463,+918686242523,8886690111g@gmail.com,0.36226385831832886,True,1
+Best Price Modern Wholesale India,warehouse_club_store,warehouse_club_store,"Rs No.495 A&B, Mangaldas Nagar, Opp SIMS college, Tobacco Colony, Mangalagiri Road ,",Guntur,522001,80.454339981079,16.29105988031,+918633051010,customer.care@walmart.com,0.6187480688095093,True,-1
+Charminar Hotel,restaurant,indian_restaurant,"Lal Talaj Masjid Complex, Ponhur Road",Guntur,522001,80.45314469,16.29102711,+919397600716,,0.3254510164260864,True,2
+Arfa Mobiles,electronics_store,mobile_phone_store,"18-24-15, opposite CHARMINAR HOTEL",Guntur,522003,80.4528498,16.29093102,+919014301880,,0.27725812792778015,True,2
+Ayyappa Binding Works,books_music_and_video_store,bookstore,"Vura, Seelam Vari St",Guntur,522003,80.44971615,16.29063545,+918186085732,ayyappabindingworks@gmail.com,0.2604156732559204,True,-1
+Santhoshi Tailoring Materials,fashion_and_apparel_store,fashion_and_apparel_store,Tunuguntavari St,Guntur,522003,80.44828029,16.29184609,+919885884473,,0.48438262939453125,True,0
+Devi Setty Mallaiah and Sons,food_and_beverage_store,grocery_store,21,Guntur,522006,80.44772,16.291952,+108632220922,,0.33026978373527527,True,0
+Venkateshwara and Company Offset Printers,shopping,shopping,"Thunuguntla Vari Street, Lalapet",Guntur,522003,80.44833944,16.29204876,,,0.27845299243927,True,0
+Vijay Krishna Graphics,shopping,shopping,"No 22-11-65, Thunuguntla Vari Street, Lalapet",Guntur,522003,80.44833044,16.29204767,+919848366154,,0.2712883949279785,True,0
+KK TRENDS,fashion_and_apparel_store,clothing_store,"D.no:78-2, 161, beside Murthy handlooms",Guntur,522003,80.44945233,16.29208353,+919966193173,,0.20405198633670807,True,0
+Chowdary Cycle Shop,sporting_goods_store,bike_store,"Jinnah Towers, Main Rd",Guntur,522003,80.447141,16.29249109,+918632223905,,0.39073964953422546,True,0
+Sri Vengamamba Ghee Sweets and Cool Drinks,casual_eatery,candy_store,"KODIGUDDU SATRAM COMPLEX, Near, STADIUM ROAD",Guntur,522001,80.45305511,16.2922863,+919966552165,,0.3116896450519562,True,3
+Quality Snacks and Tea,shopping,shopping,Maulana Abul Kalam Azad Road,Guntur,522003,80.45271548,16.29244033,,,0.34317100048065186,True,3
+Rowdy Men's Wear,fashion_and_apparel_store,clothing_store,10/1,Guntur,522003,80.45253718,16.29239243,,,0.1808830052614212,True,3
+Sri Kanaka Durga Tea Stall,restaurant,restaurant,Br Stadium Complex,Guntur,522001,80.45351814,16.29198001,,,0.29260730743408203,True,3
+Success Hari Boutiques and Aerobics,fashion_and_apparel_store,fashion_boutique,Old Guntur Main Rd,Guntur,522001,80.45696132,16.29148875,+919948204242,,0.7067992687225342,True,-1
+"New Holland Agriculture, Sree Ram Tractors",auto_dealer,auto_dealer,"Road No 363, Shed No 09,Bye Pass Road, Phase No 6",Guntur,522001,80.46018,16.28958,075694 57776,,0.77,True,4
+Mahindra Pioneer Autoworld,auto_dealer,auto_dealer,"# 149, Mangalagiri Road, Agatavarapadu",Guntur,522001,80.460464,16.289314,088855 46846,,0.77,True,4
+Duroflex,hardware_home_and_garden_store,mattress_store,"Ward No 8, Near Mahankali Temple, Main Road",Guntur,522001,80.4604643,16.2893144,099482 07109,,0.77,True,4
+Lakshmi Srinivasa General Store,food_and_beverage_store,grocery_store,,Guntur,,80.45948237600216,16.28952435083438,,,0.5611059665679932,True,4
+Sarvani Sankar Bullion Jewellers and Works,fashion_and_apparel_store,jewelry_store,"Sri Rajeshwari Nilayam, 301",Guntur,522001,80.44800307,16.28984474,+919394868558,ssbullionjw@gmail.com,0.21993544697761536,True,0
+Aditya Jewellery,shopping,shopping,Old Police Line,Guntur,522003,80.44746291,16.28939128,+918632220660,,0.22658602893352509,True,0
+Sri Lakshmi Jewellers,fashion_and_apparel_store,jewelry_store,"Flower Market, 21-2-89,CLOTH BAZAR,Main road",Guntur,522003,80.44736625,16.28929831,+919490788774,romanticjana@gmail.com,0.6841917037963867,True,0
+Morris Garages India,auto_dealer,auto_dealer,"No 36, Phase 4, Autonagar, Next to Royal Enfield Showroom",Guntur,522001,80.44722,16.28929,+919100068967,,0.9348716735839844,True,0
+Hindustan Video and Studios,shopping,shopping,Old Police Line,Guntur,522003,80.44888689,16.28912262,+918632217231,,0.31883078813552856,True,-1
+Babu Jewellers,fashion_and_apparel_store,jewelry_store,,Guntur,522003,80.4471834,16.28898094,+918121231212,,0.5633572340011597,True,0
+Biryani Palace,restaurant,indian_restaurant,1st Line,Guntur,522001,80.45144265,16.29301563,+919985015786,,0.4220166802406311,True,3
+Ice n spice Guntur,casual_eatery,ice_cream_shop,H A Complex stadium road,Guntur,522003,80.45133100472727,16.292738807867178,+919030547400,amzakriya34@gmail.com,0.8785701394081116,True,3
+Hotel Swarnandhra,restaurant,indian_restaurant,,Guntur,941735,80.452254,16.292771,,,0.5563682913780212,True,3
+Coastal Hybrid Seeds Depo,hardware_home_and_garden_store,nursery_and_gardening_store,,Guntur,522001,80.45244864,16.29276758,+918632223983,,0.4757678806781769,True,3
+National SportsWear,sporting_goods_store,sporting_goods_store,"circle, 1st 14-4-245 Main Road R.T.C Bus Stand B.R Stadium",Guntur,522001,80.45329232,16.29285261,+919032280012,nationalsportswearguntur06@gmail.com,0.7392787933349609,True,3
+Dawat Biryani House,restaurant,indian_restaurant,"Old Maharaja Complex 4th lane, Grand Trunk Rd",Guntur,522001,80.45207155,16.29284441,+917815895309,,0.643159031867981,True,3
+Royal enterprises,warehouse_club_store,warehouse_club_store,"3-27-37/2, 6th Ln",Guntur,522003,80.44738433,16.29295902,,,0.3077036142349243,True,0
+Titanic Showroom,shopping_mall,shopping_mall,Moosa Estate,Guntur,522003,80.44947354,16.29295962,,,0.3570317327976227,True,0
+JC Hosiery and Kids Stores,fashion_and_apparel_store,clothing_store,"Circle, Titanic Showroom Cellar, Beside Ramachandra Brothers, Old Bus Stand Center Old Bus Stand Trafic Signal",Guntur,522003,80.44957657,16.29304774,+919948587697,jcgroupsguntur@gmail.com,0.6730542182922363,True,0
+Sri Raghavendra Hot Chips,casual_eatery,bakery,,Guntur,,80.44890884,16.29329433,+918632331905,,0.2685715854167938,True,0
+Chandana Brothers,fashion_and_apparel_store,clothing_store,"Patny Centre, Patny Centre",Guntur,500003,80.44843382,16.29329966,+914027898383,,0.6493250727653503,True,0
+Chandanaz - The Authentic Jeweller - Gold and Silver,fashion_and_apparel_store,jewelry_store,"Grand Trunk Rd, near jinnah tower",Guntur,522003,80.44834908,16.29336776,+919010221378,,0.29860296845436096,True,0
+Sree G V R C Medical Stores,pharmacy_and_drug_store,pharmacy,"ZINNAH TOWER, MAIN ROAD, GUNTUR 522001",Guntur,522001,80.4472777,16.2934789,+919030802929,gvrcmedicals@gmail.com,0.7136380076408386,True,0
+ayush_automobiles_guntur_,vehicle_parts_store,auto_parts_store,"3/3, pothuruvari thota opp Govt boudi school kothapet\n",Guntur,522001,80.44967,16.29339,,,0.554641604423523,True,0
+Star Bike Point,vehicle_parts_store,auto_parts_store,Old Bank Street,Guntur,522001,80.45015896,16.29327698,,,0.2401150017976761,True,0
+"New Hotel Madras Bilal, GUNTUR",restaurant,restaurant,Pothuri Vari Thota 2nd Line,Guntur,522001,80.45274633,16.29350454,+919666841537,,0.7989936470985413,True,3
+Bharath Shoe Mart,fashion_and_apparel_store,shoe_store,Jinnatawar Center,Guntur,522003,80.4472052,16.29355106,+919948070592,,0.4438941180706024,True,0
+Srinivasa Electronics,electronics_store,electronics_store,"Revenue Complex , Shop No-1 Jinnah Tower centre, Main Rpad, beside Chowdary Medical",Guntur,522001,80.44783986,16.29366326,+919866653576,srinivasa.faith@gmail.com,0.6421216726303101,True,0
+Hanuma Sai Electronics,electronics_store,electronics_store,"Backside Haranath Baba Temple, Zinnah Tower",Guntur,522001,80.44783474,16.29395134,+919700306777,saiashoktej@gmail.com,0.6540656685829163,True,0
+Navatha Audio,electronics_store,electronics_store,"NAVATHA ELECTRONICS, beside R.S BROTHERS LANE",Guntur,522001,80.44832432,16.29401765,+919390069200,fandhaudio2023@gmail.com,0.5048373341560364,True,0
+Sonovision Gnt1,electronics_store,electronics_store,"Ward no 12, 49-3-91, Seelam Vari St, beside GK towers",Guntur,522001,80.44743175,16.2941956,+918636644650,,0.3742643892765045,True,0
